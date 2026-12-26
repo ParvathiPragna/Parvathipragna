@@ -96,17 +96,6 @@ Senior Backend Software Engineer with **8+ years of experience** building resili
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ParvathiPragna&show_icons=true&theme=tokyonight&hide_border=true" alt="ParvathiPragna GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParvathiPragna&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-</div>
-
----
-
 <div align="center">
 
 *Open to connecting on Backend Architecture, Distributed Systems, Cloud Platforms, and Applied AI / RAG Engineering.*
