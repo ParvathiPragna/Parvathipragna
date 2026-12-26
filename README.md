@@ -4,7 +4,7 @@
 
 **Senior Backend Software Engineer · Java, Distributed Systems & Cloud-Native Platforms**
 
-Hyderabad, India · **8+ years** designing scalable Java microservices, high-throughput data platforms, and applied **RAG / AI** systems across enterprise financial environments.
+Bengaluru, India · **8+ years** designing scalable Java microservices, high-throughput data platforms, and applied **RAG / AI** systems across enterprise financial environments.
 
 [![GitHub](https://img.shields.io/badge/GitHub-ParvathiPragna-181717?style=for-the-badge&logo=github)](https://github.com/ParvathiPragna)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-parvathipragna-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/parvathipragna/)
